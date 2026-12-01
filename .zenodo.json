@@ -1,0 +1,18 @@
+{
+  "title": "Replication package for: Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program",
+  "upload_type": "software",
+  "description": "<p>Replication package for Maida, A. and Sonedda, D. (2024), \"Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program\", <em>Journal of Human Resources</em>, 59(3), 905-928, https://doi.org/10.3368/jhr.1119-10578R2.</p><p>The package contains the Stata do-files used to build the dataset from the Campione Integrato delle Comunicazioni Obbligatorie (CICO) and to reproduce the tables and figures in the main text. The CICO microdata are owned by the Italian Ministry of Labour and Social Policies and are not included; they are available for research purposes upon request to the Ministry.</p>",
+  "creators": [
+    {"name": "Maida, Agata", "affiliation": "University of Milan"},
+    {"name": "Sonedda, Daniela", "affiliation": "University of Insubria"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["replication package", "apprenticeship", "human capital", "permanent employment", "Italy", "Stata"],
+  "related_identifiers": [
+    {"identifier": "10.3368/jhr.1119-10578R2", "relation": "isSupplementTo", "resource_type": "publication-article", "scheme": "doi"}
+  ],
+  "version": "1.0.0",
+  "references": [
+    "Maida, A. and Sonedda, D. (2024). \"Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program.\" Journal of Human Resources, 59(3), 905-928. https://doi.org/10.3368/jhr.1119-10578R2"
+  ]
+}
