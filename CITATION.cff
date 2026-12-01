@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the following article."
+type: software
+title: "Replication package for: Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program"
+authors:
+  - family-names: Maida
+    given-names: Agata
+    affiliation: University of Milan
+  - family-names: Sonedda
+    given-names: Daniela
+    affiliation: University of Insubria
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/InsIDE-Lab-DiECO/starting-out-on-the-right-foot-replication"
+keywords:
+  - replication package
+  - apprenticeship
+  - human capital
+  - permanent employment
+preferred-citation:
+  type: article
+  title: "Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program"
+  authors:
+    - family-names: Maida
+      given-names: Agata
+    - family-names: Sonedda
+      given-names: Daniela
+  journal: "Journal of Human Resources"
+  volume: 59
+  issue: 3
+  start: 905
+  end: 928
+  year: 2024
+  doi: 10.3368/jhr.1119-10578R2
+  url: "https://jhr.uwpress.org/content/59/3/905"
